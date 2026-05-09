@@ -57,9 +57,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 71c1514a6bd24e1e882cebbe1904ce04, type: 3}
   m_Name: PermanentMarker-Regular
   m_EditorClassIdentifier: 
-  hashCode: 0
+  hashCode: 676166543
   material: {fileID: -1607792135497521763}
-  materialHashCode: 0
+  materialHashCode: 1536427727
   m_Version: 1.1.0
   m_SourceFontFileGUID: 5f6c7e6cf6cfb0d439b0599aff34e55a
   m_SourceFontFile_EditorRef: {fileID: 12800000, guid: 5f6c7e6cf6cfb0d439b0599aff34e55a, type: 3}
@@ -72,11 +72,11 @@ MonoBehaviour:
     m_PointSize: 590
     m_Scale: 1
     m_LineHeight: 859.64844
-    m_AscentLine: 654.53125
+    m_AscentLine: 532.6
     m_CapLine: 437
     m_MeanLine: 349
     m_Baseline: 0
-    m_DescentLine: -187.25586
+    m_DescentLine: -77.5
     m_SuperscriptOffset: 654.53125
     m_SuperscriptSize: 0.5
     m_SubscriptOffset: -187.25586

@@ -89,6 +89,7 @@ MonoBehaviour:
     m_LabelNames:
     - default
     - popup
+    - popup_vertical
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 5475195fb7f86a243b17c8480972aa8c, type: 2}

@@ -566,7 +566,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Vertical: 0
-  FullScreen: 1
+  FullScreen: 0
   _title: {fileID: 698476330631990499}
   _infoList: {fileID: 6277923547340079485}
   _buttonList: {fileID: 6586223297527288255}
